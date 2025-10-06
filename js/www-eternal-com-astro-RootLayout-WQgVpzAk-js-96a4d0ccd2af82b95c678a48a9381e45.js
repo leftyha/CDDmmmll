@@ -1,0 +1,1 @@
+import{j as t}from"./jsx-runtime.CLpGMVip.js";import{T as o}from"./index.CgeIxswm.js";import{g as r}from"./jumbo.DmA_pJmU.js";import{r as s}from"./index.CZMpeKRu.js";import"./clsx.B-dksMZM.js";/* empty css                        */const n=()=>(s.useLayoutEffect(()=>{r()},[]),t.jsx(t.Fragment,{children:t.jsx(o,{})}));export{n as default};

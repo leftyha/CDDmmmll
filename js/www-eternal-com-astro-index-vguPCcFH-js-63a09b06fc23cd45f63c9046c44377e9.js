@@ -1,0 +1,1 @@
+import{j as s}from"./jsx-runtime.CLpGMVip.js";const r=({className:e=""})=>s.jsx("div",{className:`shimmer-container shimmer-bg ${e}`,children:s.jsx("div",{className:"shimmer-wrapper",children:s.jsx("div",{className:"shimmer-effect"})})});export{r as S};

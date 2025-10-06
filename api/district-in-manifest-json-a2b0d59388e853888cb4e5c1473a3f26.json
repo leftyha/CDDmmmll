@@ -1,0 +1,37 @@
+{
+  "short_name": "District",
+  "name": "District: Movies Events Dining",
+  "icons": [
+    {
+      "src": "https://b.zmtcdn.com/data/edition_assets/17514345049186.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://b.zmtcdn.com/data/edition_assets/17514345049309.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    },
+    {
+      "src": "https://b.zmtcdn.com/data/edition_assets/17514345049298.png",
+      "sizes": "384x384",
+      "type": "image/png"
+    },
+    {
+      "src": "https://b.zmtcdn.com/data/edition_assets/175143450493010.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "./?utm_source=web_app_manifest",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "prefer_related_applications": true,
+  "related_applications": [
+    {
+      "platform": "play",
+      "id": "com.application.zomato.district"
+    }
+  ]
+}

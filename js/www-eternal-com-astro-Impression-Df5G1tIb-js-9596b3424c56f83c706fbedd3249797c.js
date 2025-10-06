@@ -1,0 +1,1 @@
+import{T as t}from"./Tracking.CgG-Od12.js";import{r as i}from"./index.CZMpeKRu.js";import"./jumbo.DmA_pJmU.js";const m=({component:e="",meta_data:o={},page_name:r,ui_source:s=""})=>(i.useEffect(()=>{if(!r){console.error("Impression tracking requires page_name");return}t.recordImpression({component:e,meta_data:o,page_name:r,ui_source:s})},[]),null);export{m as default};
